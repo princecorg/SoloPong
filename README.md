@@ -50,6 +50,6 @@
 ---
 
 ## Ressources utiles
-- [Optimiser les animations et requestAnimationFrame (vidéo grafilart)]((https://grafikart.fr/tutoriels/animation-requestanimationframe-764)  
+- [Optimiser les animations et requestAnimationFrame (vidéo Grafikart)](https://grafikart.fr/tutoriels/animation-requestanimationframe-764)  
 - [W3Schools - Window requestAnimationFrame() Method](https://www.w3schools.com/jsref/met_win_requestanimationframe.asp)  
 
